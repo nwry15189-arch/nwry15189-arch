@@ -2,6 +2,8 @@
   "name": "nwry15189-arch",
   "compatibility_date": "2026-12-27",
   "assets": {
-    "directory": "./"
-  }
+    "directory": "./",
+    "binding": "ASSETS"
+  },
+  "main": "rostrick-worker.js"
 }
